@@ -1,7 +1,7 @@
-Production Lead
+Producer - Naomi
 
-Art lead
+Art lead - Michael
 
-Design lead - Adam Kaufman
+Design lead - Adam
 
-Programming lead
+Sound/Programming lead - Gabriel
